@@ -33,18 +33,21 @@ I combine a visual eye for UI/UX with a practical development mindset: understan
 
 ## Selected projects
 
-### AkkoPacks — Commercial Website
-Website development and customization for a commercial project in the digital-products and creator-tools space. The work involved presenting the offer through a structured sales website, organizing product information, and shaping the user journey around the product and its purchase proposition.
+### AkkoPacks — Commercial Sales Website
+
+Development and customization of a commercial website for a real client. The project involved structuring the sales presentation, organizing product information, and refining the user journey to make the offer clear and support the purchasing process.
 
 [Visit website](https://www.akkopacks.com/)
 
 ### Descronic — Interactive Web Application
+
 An interactive web project focused on structured content, user experience, and a distinctive interface. It reflects my interest in building functional web experiences that go beyond static pages.
 
 [View project](https://marvintl-24.github.io/Descronic/) · [Source code](https://github.com/MarvinTL-24/Descronic)
 
-### RX Bryan
-A portfolio website project developed as part of my web development work. It represents my focus on presenting digital work through a clear structure and intentional interface design.
+### RX Bryan — Portfolio Website
+
+A portfolio website project developed as part of my web development work, focused on presenting a professional identity and digital work through a clear structure and intentional interface design.
 
 *Project presentation link to be added.*
 
