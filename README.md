@@ -47,9 +47,9 @@ An interactive web project focused on structured content, user experience, and a
 
 ### RX Bryan — Portfolio Website
 
-A portfolio website project developed as part of my web development work, focused on presenting a professional identity and digital work through a clear structure and intentional interface design.
+A portfolio website developed for RX Bryan, focused on presenting a professional identity and digital work through a clear structure and intentional interface design.
 
-*Project presentation link to be added.*
+[Visit RX Bryan](https://rx.escorpiano18.workers.dev/)
 
 ## What I bring
 
